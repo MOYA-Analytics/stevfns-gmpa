@@ -27,7 +27,7 @@ site/
 data/case_study/*
 !data/case_study/sample_*/
 
-# Result files generated in sample runs
+# Result files generated in sample local runs
 data/case_study/*/costs-over-time*.csv
 data/case_study/*/dpacc-trajectories*.csv
 data/case_study/*/emissions-over-time*.csv

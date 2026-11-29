@@ -7,11 +7,11 @@
 
 ![Logo](img/gmpa_logo.png)
 
-This is the STEVFNs model generator fork from the original [STEVFNs model](https://github.com/OmNomNomzzz/STEVFNs/tree/main) containing modelling details used in the Global Mitigation Potential Atlas ([GMPA](https://mitigationatlas.org/)).
+This is the STEVFNs (Space-Time Energy Vector Flow Networks) model generator, based on the original [STEVFNs model](https://github.com/OmNomNomzzz/STEVFNs/tree/main). This version contains modelling updates designed for the Global Mitigation Potential Atlas ([GMPA](https://mitigationatlas.org/)).
 
 This repository has shifted package management to use `uv`, so base setup will differ from the current (as of July 2026) original repository until changes are pushed upstream.
 
-To set up case studies and run different tests, you need to clone this repository as instructed, and follow the setup instructions that follow. 
+To set up case studies and run different tests locally, clone this repository as instructed below and follow initial setup instructions. Detailed documentation on the model and further assumptions for GMPA are documented in the [Documentation page](https://moya-analytics.github.io/stevfns-gmpa/) for this repository.
 
 ## Set up and first run
 
@@ -58,50 +58,56 @@ uv sync
 > You should have installed `uv` as instructed in step 0. for this to work
 
 
+### 4. Quick run pre-defined sample_autarky case study
 
-### 4. Quick run pre-defined test-collab case study
+The repository natively includes some input data and a case study defined for an autarky case study (single country). This is located in case_study/sample_autarky. 
 
-The repository natively includes some input data and a case study defined for a two-country collaboration. This is located in Case_Study/test-collab. 
-
-To run this case, from the repository root in your terminal, run
+To run this case, from the repository root in your terminal, run:
 
 ```
-uv run python run_cases.py --name test-collab
+uv run python run_cases.py --name sample_autarky
 ```
 
 Your terminal should quickly solve and display something like this: 
 ```console
---- Running: test-collab with clarabel solver ---
+--- Running: sample_autarky with highs solver ---
 
 ========================== Building ==========================
-Time taken to build network =  0.6059021949768066 s
+Time taken to build network =  3.7374179363250732 s
 
-================== Updating for Scenario BAU ==================
+================== Updating for Scenario 2C ==================
 
-Time taken to update network =  0.011281967163085938 s
------------------ Scenario BAU Main Results ----------------------
+Time taken to update network =  0.06035780906677246 s
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+----------------- Scenario 2C Main Results ----------------------
 
-Time taken to solve problem =  0.8200230598449707 s
+Time taken to solve problem =  8.669956922531128 s
 optimal
-Total cost to satisfy all demand =  101.25240164207851  Billion USD
-Total emissions =  10.66361512 MtCO2e
-------------------  All Scenarios Run  ------------------------
- Time to build network, run all scenarios, export and plot data 0.02396846612294515 min
+Total cost to satisfy all demand =  1635.1760844620183  Billion USD
 
-All case studies completed successfully.
+================== Updating for Scenario 2.5C ==================
+
+Time taken to update network =  0.04376387596130371 s
+----------------- Scenario 2.5C Main Results ----------------------
+
+Time taken to solve problem =  0.8643791675567627 s
+optimal
+Total cost to satisfy all demand =  1639.78446998834  Billion USD
+
+------------------  All Scenarios Run  ------------------------
+ Time to build network, run all scenarios, export and plot data 0.22393468221028645 min
 ```
 
-> [!NOTE]
-> A plot window will open after the run completes. Close it to view other result plots and return control to your terminal.
-
 Once you have been able to run the pre-defined minimal case study, you can create your own and run the model.
+There is a sample_collab case study available as well for reference on how to design a case where two countries are collaborating. 
 
 
 ## Custom Case Studies
 
 ### 1. Create a Case Study folder
 
-In Data/Case_Study, create a new folder with your case study name. If you have selected a country, for example Indonesia, this may be something representative like `id-test`, or if you want multiple countries for collaboration, it could be `id-sg-collab`. Think of names that are simple but descriptive. 
+In data/case_study, create a new folder with your case study name. If you have selected a country, for example Indonesia, this may be something representative like `id-test`, or if you want multiple countries for collaboration, it could be `id-sg-collab`. Think of names that are simple but descriptive. 
 
 > [!NOTE]
 > Case Study folder naming convention
@@ -121,7 +127,7 @@ A case study needs four basic parts before it can be run:
 	b. Location_Parameters.csv
 	c. System_Parameters.csv
 
-For your initial test, System_Parameters.csv and Location_Parameters.csv can be copied from test-collab case study scenario. These include all the locations where asset data is readily available in the repository so you can use without additional data collection, as well as pre-determined system details (1-hour timesteps, 30-year project and 5% discount rates).
+For your initial test, System_Parameters.csv and Location_Parameters.csv can be copied from test-collab case study scenario. These include all the locations where asset data is readily available in the repository so you can use without additional data collection, as well as pre-determined system details (1-hour timesteps, 25-year project and 5% discount rates).
 
 #### Network_Structure.csv
 ---
@@ -153,29 +159,11 @@ The `Network_Structure.csv` file defines where and which assets may be installed
 ##### Technology selection
 ---
 
-For your first model, choose a few assets from the following list to build a network.
-
-1. BESS
-2. EL_Demand
-3. EL_Transport (HVDC cables)
-4. EL_to_HTH
-5. EL_to_NH3
-6. FF_to_HTH
-7. NH3_Storage
-8. NH3_Transport
-9. NH3_to_EL
-10. NH3_to_HTH
-11. PP_CO2
-12. RE_PV_Openfield_Lim
-13. RE_PV_Rooftop_Lim
-14. RE_Wind_Offshore_Lim (any or several of the 0-9 types of this asset)
-15. RE_Wind_Onshore_Lim (any or several of the 0-9 types of this asset)
+For your first model, use the sample case studies as references of available technologies. Data is available in this repository for Location 1 (referencing Indonesia), but additional data may be required if different locations are to be used.
 
 These assets currently have data availability for all the locations in the `Location_Parameters.csv` found in the included test scenario folder, so can be immediately used under those assumptions.
 
-If you want to use another available asset in the src/assets folder, check their `parameters.csv` file to check what data is available and can be run as-is.
-
-Otherwise, data collection and definition will be required.
+If you want to use another available asset in the src/assets folder, check their `parameters.csv` file to check what data is available and can be run as-is. Otherwise, data collection and definition will be required.
 
 
 #### scenario_folder/Asset_Parameters.csv
