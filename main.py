@@ -146,22 +146,6 @@ def main():
         emissions_by_country_df = aggregate_emissions_by_country(emissions_df)
         append_and_save(emissions_by_country_df,
                 os.path.join(case_study_folder, "emissions-over-time-by-country.csv"))
-        
-        #hourly_flows_df = compile_hourly_flows(
-        #    my_network=my_network,
-        #    network_structure_df=network_structure_df,
-        #    location_parameters_df=location_parameters_df,
-        #    readable_names_df=readable_names_df,
-        #    scenario_id=my_network.scenario_name,
-        #    case_id=case_study_name,
-        #    start_year=2026,
-        #)
-        #append_and_save(hourly_flows_df, hourly_flows_filename)
-
-        print("VEH ICE FRT size Mvehkm", my_network.assets[40].get_operating_stock())
-        print("VEH ICE FRT size Mtkm", my_network.assets[40].get_operating_stock_demand_units())
-        print("VEH EL FRT size", my_network.assets[41].get_operating_stock())
-        print("VEH FRT Demand size", my_network.assets[37].asset_size()) 
     
     final_time = time.time()
 
