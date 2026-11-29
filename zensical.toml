@@ -1,8 +1,8 @@
 [project]
 site_name = "STEVFNs Documentation"
-site_url = "https://stevfns-documentation.readthedocs.io"
-repo_url = "https://github.com/m-sgstyb/stevfns-gmpa"
-repo_name = "m.sgstyb/stevfns-gmpa"
+site_url = "https://moya-analytics.github.io/stevfns-gmpa/"
+repo_url = "https://github.com/MOYA-Analytics/stevfns-gmpa"
+repo_name = "MOYA-Anayltics/stevfns-gmpa"
 copyright = "Copyright © 2026 MOYA Analytics"
 
 nav = [
