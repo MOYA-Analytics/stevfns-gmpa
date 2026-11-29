@@ -1,8 +1,8 @@
 # GMPA - STEVFNs modelling
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://choosealicense.com/licenses/mit/)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/y/m-sgstyb/stevfns-gmpa?color=green)
-![GitHub repo size](https://img.shields.io/github/repo-size/m-sgstyb/stevfns-gmpa?color=orange)
-[![CI](https://github.com/m-sgstyb/stevfns-gmpa/actions/workflows/ci.yml/badge.svg)](https://github.com/m-sgstyb/stevfns-gmpa/actions/workflows/ci.yml)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/y/MOYA-Analytics/stevfns-gmpa?color=green)
+![GitHub repo size](https://img.shields.io/github/repo-size/MOYA-Analytics/stevfns-gmpa?color=orange)
+[![CI](https://github.com/MOYA-Analytics/stevfns-gmpa/actions/workflows/ci.yml/badge.svg)](https://github.com/MOYA-Analytics/stevfns-gmpa/actions/workflows/ci.yml)
 
 
 ![Logo](img/gmpa_logo.png)
@@ -27,7 +27,7 @@ To set up case studies and run different tests, you need to clone this repositor
 In your terminal, navigate to a local directory where you will want to keep the STEVFNs repository folder. Once there, run
 
 ```
-git clone https://github.com/m-sgstyb/stevfns-gmpa.git
+git clone https://github.com/MOYA-Analytics/stevfns-gmpa.git
 ```
 
 This should take a minute or two and will create a stevfns-gmpa folder in that directory with all the files from the main branch in the repository.
