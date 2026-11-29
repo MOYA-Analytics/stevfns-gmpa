@@ -30,6 +30,14 @@ nav = [
   { "Tutorials" = [
     { "STEVFNs theory" = "tutorials/stevfns-theory.md" },
   ]},
+  { "Decisions Log" = [
+    { "Index" = "decisions/index.md" },
+    { "001 uv replaces conda" = "decisions/001_uv.md" },
+    { "002 new repo" = "decisions/002_new_repo.md" },
+    { "003 decouple data" = "decisions/003_decouple_data.md" },
+    { "004 asset restructure" = "decisions/004_asset_restructure.md" },
+    { "005 zensical docs" = "decisions/005_zensical.md" },
+  ]},
 ]
 
 extra_css = [
