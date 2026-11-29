@@ -1,0 +1,35 @@
+# Python build artifacts
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# macOS Finder metadata
+*.DS_Store
+
+# Ruff linter cache
+.ruff_cache/
+
+# Zensical docs build
+site/
+
+# VS Code
+.vscode/
+
+# Data folder: ignore everything except samples
+data/case_study/*
+!data/case_study/sample_*/
+
+# Result files generated in sample runs
+data/case_study/*/costs-over-time*.csv
+data/case_study/*/dpacc-trajectories*.csv
+data/case_study/*/emissions-over-time*.csv
+data/case_study/*/installed-cap-over-time*.csv
+

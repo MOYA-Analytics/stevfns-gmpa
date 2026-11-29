@@ -1,0 +1,37 @@
+﻿Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,capacity_factor,lifespan,lifespan_units,existing_capacity,existing_capaacity_unit,existing_capacity_decay_rate,interest_rate,location_name
+0,6.5,B. USD/GWp,0.00002,B. USD/GWh,0,525600,hours,0,GWp,0,0.095,SG
+1,6.5,B. USD/GWp,0.00002,B. USD/GWh,0.9,525600,hours,0,GWp,0,0.095,ID
+2,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,MY
+3,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,BN
+4,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,KH
+5,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,MM
+6,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,PH
+7,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,TH
+8,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,VN
+9,1,G$/GWp,2.90E-05,G$/GWh,0.9,525600,h,50,GWp,0.01,0.08,LA
+10,,,,,,,,,,,,AU
+11,,,,,,,,,,,,SA
+12,,,,,,,,,,,,IN
+13,,,,,,,,,,,,AE
+14,,,,,,,,,,,,MA
+15,,,,,,,,,,,,KE
+16,,,,,,,,,,,,ZA
+17,,,,,,,,,,,,KR
+18,,,,,,,,,,,,EG
+19,,,,,,,,,,,,NG
+20,,,,,,,,,,,,BR
+21,,,,,,,,,,,,CO
+22,,,,,,,,,,,,PE
+23,,,,,,,,,,,,CL
+24,,,,,,,,,,,,FR
+25,,,,,,,,,,,,DE
+26,,,,,,,,,,,,US
+27,,,,,,,,,,,,RU
+28,,,,,,,,,,,,CN
+29,,,,,,,,,,,,TR
+30,,,,,,,,,,,,JP
+31,,,,,,,,,,,,CA
+32,,,,,,,,,,,,CH
+33,,,,,,,,,,,,GB
+34,,,,,,,,,,,,MX
+35,,,,,,,,,,,,NO

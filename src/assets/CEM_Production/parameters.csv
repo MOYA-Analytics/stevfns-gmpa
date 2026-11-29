@@ -1,0 +1,37 @@
+Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,lifespan,lifespan_units,fuel_emissions_factor,fuel_emissions_factor,process_emissions_factor,process_emissions_factor_unit,clinker_to_cement_ratio,electricity_intensity,electricity_intensity_unit,interest_rate,existing_capacity,existing_capacity_decay_rate,location_name
+0,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0,94,GWh/Mt cement,0.095,0,0,SG
+1,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0.685,94,GWh/Mt cement,0.095,66.924,0.05,ID
+2,,,,,,,,,,,,,,,,,MY
+3,,,,,,,,,,,,,,,,,BN
+4,,,,,,,,,,,,,,,,,KH
+5,,,,,,,,,,,,,,,,,MM
+6,,,,,,,,,,,,,,,,,PH
+7,,,,,,,,,,,,,,,,,TH
+8,,,,,,,,,,,,,,,,,VN
+9,,,,,,,,,,,,,,,,,LA
+10,,,,,,,,,,,,,,,,,AU
+11,,,,,,,,,,,,,,,,,SA
+12,,,,,,,,,,,,,,,,,IN
+13,,,,,,,,,,,,,,,,,AE
+14,,,,,,,,,,,,,,,,,MA
+15,,,,,,,,,,,,,,,,,KE
+16,,,,,,,,,,,,,,,,,ZA
+17,,,,,,,,,,,,,,,,,KR
+18,,,,,,,,,,,,,,,,,EG
+19,,,,,,,,,,,,,,,,,NG
+20,,,,,,,,,,,,,,,,,BR
+21,,,,,,,,,,,,,,,,,CO
+22,,,,,,,,,,,,,,,,,PE
+23,,,,,,,,,,,,,,,,,CL
+24,,,,,,,,,,,,,,,,,FR
+25,,,,,,,,,,,,,,,,,DE
+26,,,,,,,,,,,,,,,,,US
+27,,,,,,,,,,,,,,,,,RU
+28,,,,,,,,,,,,,,,,,CN
+29,,,,,,,,,,,,,,,,,TR
+30,,,,,,,,,,,,,,,,,JP
+31,,,,,,,,,,,,,,,,,CA
+32,,,,,,,,,,,,,,,,,CH
+33,,,,,,,,,,,,,,,,,GB
+34,,,,,,,,,,,,,,,,,MX
+35,,,,,,,,,,,,,,,,,NO
