@@ -29,3 +29,8 @@ scenario_name,co2_budget,co2_budget_unit,case_study
 3C,1000,MtCO2e,Autarky_ID
 3C,900,MtCO2e,Autarky_ID
 3C,700,MtCO2e,Autarky_ID
+2C,1350,MtCO2e,sample_collab
+2C,1150,MtCO2e,sample_collab
+2C,1000,MtCO2e,sample_collab
+2C,900,MtCO2e,sample_collab
+2C,700,MtCO2e,sample_collab

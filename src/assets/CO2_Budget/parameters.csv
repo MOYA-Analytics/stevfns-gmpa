@@ -1,3 +1,3 @@
 Type,trajectory_filename,case_study
-0,reference_emissions,bau_least_cost
-1,emissions_budget_profiles,Autarky_ID
+0,emissions_budget_profiles,sample_collab
+1,emissions_budget_profiles,sample_autarky
