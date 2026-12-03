@@ -138,8 +138,8 @@ class Base_Vehicle_Asset_STEVFNs(Stock_Asset_STEVFNs):
         sizing_constant = self._load_sizing_constant()
         self._update_sizing_constant(sizing_constant)
         self._update_new_capacity_decom_mask()
-        self._update_existing_capacity_vec()
-        return
+        self._update_existing_capacity_vec() 
+        return 
 
     def _year_for_edge(self, edge_number):
         """Identify which year a given hour sample index falls in.
@@ -170,12 +170,13 @@ class Base_Vehicle_Asset_STEVFNs(Stock_Asset_STEVFNs):
         """operating fleet size per period for plotting"""
         return self.get_operating_stock()
 
-    def get_operating_stock_demand_units(self):
+    def get_operating_stock(self):
         """Operating fleet size in relevant demand asset's units to be
-        directly comparable with demand
+        directly comparable with demand. Override Base_Stock_Assets.py
         """
-        stock = self.get_operating_stock()
-        return None if stock is None else stock * self._load_factor()
+        stock = None if self.new_capacity.value is None else np.array(self.carryover_out.value)
+        stock_demand_units = None if stock is None else stock * self._load_factor()
+        return stock_demand_units
 
     def get_hourly_flows(self):
         """Hourly veh-km (M veh-km per sampled hour)."""
