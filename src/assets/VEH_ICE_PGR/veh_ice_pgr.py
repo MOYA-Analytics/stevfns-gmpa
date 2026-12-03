@@ -16,8 +16,8 @@ class VEH_ICE_PGR_Asset(Base_Vehicle_Asset_STEVFNs):
     target_node_type_co2 = "CO2_Budget"
     stock_node_type = "VEH_ICE_PGR_Stock"
     capacity_node_type = "VEH_ICE_PGR_Capacity"
-    capacity_unit = "mtkm"
-    demand_unit = "mtkm"
+    capacity_unit = "mpkm"
+    demand_unit = "mpkm"
     period = 1
     transport_time = 0
     
