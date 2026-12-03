@@ -39,7 +39,7 @@ class STL_BF_BOF_Asset(Stock_Asset_STEVFNs):
         return electricity_intensity * flows
 
     @staticmethod
-    def conversion_function(flows, params):
+    def conversion_fun(flows, params):
         """
         Actual output from nameplate 
         """

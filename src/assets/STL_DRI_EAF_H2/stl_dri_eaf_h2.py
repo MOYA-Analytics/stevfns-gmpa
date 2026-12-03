@@ -48,7 +48,7 @@ class STL_DRI_EAF_H2_Asset(Stock_Asset_STEVFNs):
         return hydrogen_factor * flows
 
     @staticmethod
-    def conversion_function(flows, params):
+    def conversion_fun(flows, params):
         """
         Actual output from nameplate 
         """
