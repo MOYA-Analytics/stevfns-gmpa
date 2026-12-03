@@ -68,6 +68,7 @@ class PP_OIL_CO2_Asset(Stock_Asset_STEVFNs):
 
     def build_edges(self):
         self.edges = []
+        self.emissions_edges = []
         for edge_number in range(self.number_of_edges):
             self.build_edge(edge_number)
         self._build_stock_edges()
@@ -101,6 +102,7 @@ class PP_OIL_CO2_Asset(Stock_Asset_STEVFNs):
 
         edge = Edge_STEVFNs()
         self.edges.append(edge)
+        self.emissions_edges.append(edge)
         edge.attach_source_node(self.network.extract_node(
             self.source_node_location, self.source_node_type, period_number))
         edge.attach_target_node(self.network.extract_node(
@@ -162,17 +164,10 @@ class PP_OIL_CO2_Asset(Stock_Asset_STEVFNs):
                 for start, end in zip(self.period_boundaries[:-1], self.period_boundaries[1:])]
 
     def get_period_emissions(self):
-        flows_full = np.array(self.get_hourly_flows())
-        emissions_per_period = []
-        for period in range(0,self.num_periods):
-            start, end = self.period_boundaries[period], self.period_boundaries[period + 1]
-            period_flows = self.flows[start:end]
-            period_emissions = cp.sum(self.conversion_fun_2(period_flows, self.conversion_fun_params_2))
-            hours_per_day = 24
-            sampled_days = int((self.number_of_edges / hours_per_day) / self.num_years)
-            period_emissions *= (365 / sampled_days)
-            emissions_per_period.append(-period_emissions.value) # return positive value for emissions from this asset
-        return emissions_per_period
+        """Returns average annualised emissions for this asset
+        """
+        totals_per_period = [-em.flow.value for em in self.emissions_edges]
+        return np.array([t / self._years_in_period(p) for p, t in enumerate(totals_per_period)])
 
 
     def get_asset_sizes(self):

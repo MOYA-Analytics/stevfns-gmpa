@@ -243,8 +243,8 @@ class Asset_STEVFNs:
         country = self.get_results_country(location_lookup)
 
         metric_specs = [
-            ("cost", "Billion USD", self.get_period_costs),
-            ("emissions", "MtCO2e", self.get_period_emissions),
+            ("cost", "Billion USD/yr", self.get_period_costs), # reporting avg annual values
+            ("emissions", "MtCO2e/yr", self.get_period_emissions), # reporting avg annual values
             ("new_capacity", getattr(self, "capacity_unit", "GWp"), self.get_new_capacity),
             ("stock_capacity", getattr(self, "capacity_unit", "GWp"), self.get_operating_stock)
         ]
