@@ -20,8 +20,8 @@ class VEH_EL_FRT_Asset(Base_Vehicle_Asset_STEVFNs):
     batt_node_type = "FRT_VEH_BESS" # Charging EV hourly edges
     batt_cap_node_type = "FRT_EV_BESS_Cap"
     charge_limit_node_type = "FRT_EV_Charge_Limit"
-    capacity_unit = "mtkm"
-    demand_unit = "mtkm"
+    capacity_unit = "mtkm/yr"
+    demand_unit = "mtkm/yr"
     period = 1
     transport_time = 0
 

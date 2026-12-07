@@ -166,6 +166,12 @@ class Base_Vehicle_Asset_STEVFNs(Stock_Asset_STEVFNs):
         return [flows_full[start:end]
                 for start, end in zip(self.period_boundaries[:-1], self.period_boundaries[1:])]
 
+    def get_new_capacity(self):
+        """Per-period new installed capacity, length num_periods.
+        Overrides from Base_Assets, converts to demand units"""
+        if self.new_capacity.value is None: return None
+        return np.array(self.new_capacity.value) * self._load_factor() # mpkm or mtkm
+
     def get_period_capacity(self):
         """operating fleet size per period for plotting"""
         return self.get_operating_stock()
