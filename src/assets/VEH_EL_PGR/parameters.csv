@@ -1,6 +1,6 @@
 ﻿Type,sizing_constant,sizing_constant_unit,load_factor,load_factor_unit,lifespan,lifespan_units,energy_intensity,energy_intensity_unit,charge_efficiency,battery_energy_per_capacity,battery_energy_per_capacity_unit,charge_rate_per_capacity,charge_rate_per_capacity_unit,existing_capacity,existing_capacity_unit,existing_capacity_decay_rate,interest_rate,location_name
-0,0.150681835,G$/mveh-km,2,mpgr/mveh,175200,h,0.5,GWh/mpkm,0.8,0.002777778,GWh/mveh-km,0.0007,GW/mveh-km,0,mpkm,0,0.085,SG
-1,0.150681835,G$/mveh-km,2,mpgr/mveh,175200,h,0.5,GWh/mpkm,0.8,0.002777778,GWh/mveh-km,0.0007,GW/mveh-km,236758.1226,mpkm,0.05,0.085,ID
+0,0.000150682,G$/mveh-km,2,mpgr/mveh,175200,h,0.5,GWh/mpkm,0.8,0.002777778,GWh/mveh-km,0.0007,GW/mveh-km,0,mpkm,0,0.085,SG
+1,0.000150682,G$/mveh-km,2,mpgr/mveh,175200,h,0.5,GWh/mpkm,0.8,0.002777778,GWh/mveh-km,0.0007,GW/mveh-km,236758.1226,mpkm,0.05,0.085,ID
 2,,,,,,,,,,,,,,,,,,MY
 3,,,,,,,,,,,,,,,,,,BN
 4,,,,,,,,,,,,,,,,,,KH
