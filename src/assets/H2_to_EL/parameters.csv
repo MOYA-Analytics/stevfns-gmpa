@@ -6,8 +6,8 @@ Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,con
 4,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,KH
 5,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,MM
 6,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,PH
-7,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,TH
-8,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,VN
+7,0.02,B. USD/(Mt · h),0.0002,B. USD/Mt,18,GWh/Mt,87600,hours,0,Gg H2,0,0.07,TH
+8,0.02,B. USD/(Mt · h),0.0002,B. USD/Mt,18,GWh/Mt,87600,hours,0,Gg H2,0,0.095,VN
 9,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,LA
 10,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,AU
 11,2.385,G$/(Gg/h),0.00E+00,G$/Gg,3.11,GWh/Gg,262800,h,0,Gg H2,0,0.1,SA

@@ -1,13 +1,13 @@
 Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,lifespan,lifespan_units,fuel_emissions_factor,fuel_emissions_factor,process_emissions_factor,process_emissions_factor_unit,clinker_to_cement_ratio,electricity_intensity,electricity_intensity_unit,interest_rate,existing_capacity,existing_capacity_decay_rate,location_name
 0,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0,94,GWh/Mt cement,0.095,0,0,SG
 1,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0.685,94,GWh/Mt cement,0.095,66.924,0.05,ID
-2,,,,,,,,,,,,,,,,,MY
-3,,,,,,,,,,,,,,,,,BN
+2,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0.685,94,GWh/Mt cement,0.095,66.924,0.05,MY
+3,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0.685,94,GWh/Mt cement,0.095,66.924,0.05,BN
 4,,,,,,,,,,,,,,,,,KH
 5,,,,,,,,,,,,,,,,,MM
 6,,,,,,,,,,,,,,,,,PH
-7,,,,,,,,,,,,,,,,,TH
-8,,,,,,,,,,,,,,,,,VN
+7,0.18,B. USD/Mt cement,0.02,B. USD/Mt cement,350400,hours,0.00035,0.00035,0.52,MtCO2e/Mt cement,0.75,100,GWh/Mt cement,0.07,42.74,0,TH
+8,0.017,B. USD/Mt cement,0.03036,B. USD/Mt cement,219000,hours,0.622,0.622,0.52,MtCO2e/Mt clinker,0.82,94,GWh/Mt cement,0.095,106.952,0,VN
 9,,,,,,,,,,,,,,,,,LA
 10,,,,,,,,,,,,,,,,,AU
 11,,,,,,,,,,,,,,,,,SA

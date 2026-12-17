@@ -1,15 +1,15 @@
 ﻿Type,annual_demand,annual_demand_unit,location_name
 0,pgr_demand,million passenger-km,SG
 1,pgr_demand,million passenger-km,ID
-2,,,MY
-3,,,BN
-4,,,KH
-5,,,MM
-6,,,PH
-7,,,TH
-8,,,VN
-9,,,LA
-10,,,AU
+2,pgr_demand,million passenger-km,MY
+3,pgr_demand,million passenger-km,BN
+4,pgr_demand,million passenger-km,KH
+5,pgr_demand,million passenger-km,MM
+6,pgr_demand,million passenger-km,PH
+7,pgr_demand,million passenger-km,TH
+8,pgr_demand,million passenger-km,VN
+9,pgr_demand,million passenger-km,LA
+10,,million passenger-km,AU
 11,,,SA
 12,,,IN
 13,,,AE

@@ -1,13 +1,13 @@
 Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,lifespan,lifespan_units,emissions_factor,emissions_factor,electricity_intensity,electricity_intensity_unit,h2_factor,h2_factor_unit,capacity_factor,interest_rate,existing_capacity,existing_capacity_decay_rate,location_name
-0,0.53,G$/Mt steel yr,0.103,G$/Mt steel,175200,hours,0.2,0.2,1200,GWh/Mt steel,60,Gg H2 / Mt steel,0.85,0.1,0,0,SG
+0,0.53,G$/Mt steel yr,0.103,G$/Mt steel,175200,hours,0.2,0.2,1200,GWh/Mt steel,0,Gg H2 / Mt steel,0.85,0.1,0,0,SG
 1,0.53,G$/Mt steel yr,0.103,G$/Mt steel,175200,hours,0.2,0.2,1200,GWh/Mt steel,60,Gg H2 / Mt steel,0.85,0.1,0,0,ID
 2,,,,,,,,,,,,,,,,,MY
 3,,,,,,,,,,,,,,,,,BN
 4,,,,,,,,,,,,,,,,,KH
 5,,,,,,,,,,,,,,,,,MM
 6,,,,,,,,,,,,,,,,,PH
-7,,,,,,,,,,,,,,,,,TH
-8,,,,,,,,,,,,,,,,,VN
+7,0.53,G$/Mt steel yr,0.103,G$/Mt steel,175200,hours,0.2,0.2,1200,GWh/Mt steel,0,Gg H2 / Mt steel,0.85,0.1,0,0,TH
+8,0.53,G$/Mt steel yr,0.103,G$/Mt steel,175200,hours,0.2,0.2,1200,GWh/Mt steel,0,Gg H2 / Mt steel,0.85,0.1,0,0,VN
 9,,,,,,,,,,,,,,,,,LA
 10,,,,,,,,,,,,,,,,,AU
 11,,,,,,,,,,,,,,,,,SA

@@ -6,8 +6,8 @@ Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,con
 4,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,KH
 5,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,MM
 6,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,PH
-7,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,TH
-8,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,VN
+7,0.9,B. USD/GWp,0.00001,B. USD/GWh,0.0000182,MtH2/GWh,175200,hours,0,Mt Cement/year,0,0.07,TH
+8,0.9,B. USD/GWp,0.00001,B. USD/GWh,0.0000182,MtH2/GWh,175200,hours,0,Mt Cement/year,0,0.095,VN
 9,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,LA
 10,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,AU
 11,1.718,G$/GWp,0.00E+00,G$/GWh,0.02,Gg/GWh,262800,h,0,GWp,0,0.1,SA

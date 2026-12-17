@@ -6,8 +6,8 @@ Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,lif
 4,,,,,,,,,,,,,,,KH
 5,,,,,,,,,,,,,,,MM
 6,,,,,,,,,,,,,,,PH
-7,,,,,,,,,,,,,,,TH
-8,,,,,,,,,,,,,,,VN
+7,0.316,G$/Mt steel yr,0.113,G$/Mt steel,175200,hours,2.3,2.3,204,GWh/Mt steel,0.85,0.08,0,0,TH
+8,0.316,G$/Mt steel yr,0.113,G$/Mt steel,175200,hours,2.3,2.3,204,GWh/Mt steel,0.85,0.08,17.4,0.05,VN
 9,,,,,,,,,,,,,,,LA
 10,,,,,,,,,,,,,,,AU
 11,,,,,,,,,,,,,,,SA

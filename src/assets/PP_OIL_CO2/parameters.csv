@@ -6,8 +6,8 @@ Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,exi
 4,0.8,G$/GWp,2.00E-04,G$/GWh,0,GWp,0,0.03,219000,h,0.20196,GgCO2e/GWh,KH
 5,0.807,G$/GWp,0.000277778,G$/GWh,0,GWp,0,0.03,219000,h,0.20196,GgCO2e/GWh,MM
 6,0.807,G$/GWp,0.000277778,G$/GWh,0,GWp,0,0.03,219000,h,0.20196,GgCO2e/GWh,PH
-7,0.8,G$/GWp,2.00E-04,G$/GWh,0,GWp,0,0.03,219000,h,0.20196,GgCO2e/GWh,TH
-8,0.807,G$/GWp,0.000277778,G$/GWh,0,GWp,0,0.03,219000,h,0.20196,GgCO2e/GWh,VN
+7,0.8,B. USD/GWp,0.00018,B. USD/GWh,0.355,GWp,0,0.07,262800,hours,0.0007,MtCO2e/GWh,TH
+8,0.8,B. USD/GWp,0.00018,B. USD/GWh,0.85,GWp,0,0.095,262800,hours,0.0007,MtCO2e/GWh,VN
 9,0.8,G$/GWp,2.00E-04,G$/GWh,0,GWp,0,0.03,219000,h,0.20196,GgCO2e/GWh,LA
 10,,,,,,,,,,,,,AU
 11,,,,,,,,,,,,,SA

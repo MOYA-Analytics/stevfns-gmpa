@@ -6,8 +6,8 @@ Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,lif
 4,,,,,,,,,,,,,,,KH
 5,,,,,,,,,,,,,,,MM
 6,,,,,,,,,,,,,,,PH
-7,,,,,,,,,,,,,,,TH
-8,,,,,,,,,,,,,,,VN
+7,0.347,B. USD/Mt cement,0.114,B. USD/Mt cement,219000,h,0.52,MtCO2e/Mt clinker,0.75,1002.2222,GWh/Mt cement,0.095,0,0,TH
+8,0.347,B. USD/Mt cement,0.114,B. USD/Mt cement,219000,h,0.52,MtCO2e/Mt clinker,0.82,1002.2222,GWh/Mt cement,0.095,0,0,VN
 9,,,,,,,,,,,,,,,LA
 10,,,,,,,,,,,,,,,AU
 11,,,,,,,,,,,,,,,SA

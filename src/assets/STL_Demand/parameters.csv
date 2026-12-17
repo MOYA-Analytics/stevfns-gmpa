@@ -6,8 +6,8 @@ Type,demand,location_name
 4,,KH
 5,,MM
 6,,PH
-7,,TH
-8,,VN
+7,stl_demand,TH
+8,stl_demand,VN
 9,,LA
 10,,AU
 11,,SA

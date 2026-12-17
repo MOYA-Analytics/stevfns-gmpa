@@ -34,3 +34,13 @@ scenario_name,co2_budget,co2_budget_unit,case_study
 2C,1000,MtCO2e,sample_collab
 2C,900,MtCO2e,sample_collab
 2C,700,MtCO2e,sample_collab
+2C,1000000000,MtCO2e,sample_collab_4
+2C,1000000000,MtCO2e,sample_collab_4
+2C,1000000000,MtCO2e,sample_collab_4
+2C,1000000000,MtCO2e,sample_collab_4
+2C,1000000000,MtCO2e,sample_collab_4
+2.5C,1000000000,MtCO2e,sample_collab_4
+2.5C,1000000000,MtCO2e,sample_collab_4
+2.5C,1000000000,MtCO2e,sample_collab_4
+2.5C,1000000000,MtCO2e,sample_collab_4
+2.5C,1000000000,MtCO2e,sample_collab_4

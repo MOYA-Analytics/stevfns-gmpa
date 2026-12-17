@@ -1,13 +1,13 @@
 Type,profile_filename,set_size,set_number,location_name
-0,SGP_2050_GW,24,0,SG
-1,IDN_2050_GW,24,0,ID
+0,SG_el_demand,24,0,SG
+1,ID_el_demand,24,0,ID
 2,MYS_2050_GW,24,0,MY
 3,MYS_2050_GW,24,0,BN
 4,BRN_2050_GW,24,0,KH
 5,KHM_2050_GW,24,0,MM
 6,MMR_2050_GW,24,0,PH
-7,PHL_2050_GW,24,0,TH
-8,THA_2050_GW,24,0,VN
+7,TH_el_demand,24,0,TH
+8,VN_el_demand,24,0,VN
 9,VNM_2050_GW,24,0,LA
 10,LAO_2050_GW,24,0,AU
 11,AUS_2050_GW,24,0,SA

@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 
 import pandas as pd
+import numpy as np
 import time
 import os
 import cvxpy as cp
@@ -75,8 +76,6 @@ def main():
         my_network.update(location_parameters_df, asset_parameters_df, system_parameters_df)
         my_network.scenario_name = os.path.basename(scenario_folder)
 
-        #print("VEH EL FRT nodes", my_network.assets[41])
-        #print("VEH EL PGR nodes", my_network.assets[42])
 
         end_time = time.time()
         print("Time taken to update network = ", end_time - start_time, "s")
@@ -146,7 +145,10 @@ def main():
         emissions_by_country_df = aggregate_emissions_by_country(emissions_df)
         append_and_save(emissions_by_country_df,
                 os.path.join(case_study_folder, "emissions-over-time-by-country.csv"))
-    
+        np.savetxt("wind_onshore_0_profile.csv", my_network.assets[3].gen_profile.value, delimiter=",")
+        #np.savetxt("stl_demand_values.csv", my_network.assets[33].flows.value, delimiter=",")
+        #np.savetxt("vehfrt_demand_values.csv", my_network.assets[37].flows.value, delimiter=",")
+        #np.savetxt("vehpgr_demand_values.csv", my_network.assets[38].flows.value, delimiter=",")
     final_time = time.time()
 
     print("------------------  All Scenarios Run  ------------------------\n",

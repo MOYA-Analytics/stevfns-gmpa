@@ -6,8 +6,8 @@ Type,sizing_constant,sizing_constant_unit,usage_constant,usage_constant_unit,exi
 4,0,G$/GWp,1.14E-05,G$/GWh,1.298,GWp,0,0.5,0,876000,h,KH
 5,0,G$/GWp,1.10E-05,G$/GWh,2.587,GWp,0,0.5,0,876000,h,MM
 6,0,G$/GWp,1.10E-05,G$/GWh,3.282,GWp,0,0.5,0,876000,h,PH
-7,0,G$/GWp,1.10E-05,G$/GWh,3.57,GWp,0,0.5,0,876000,h,TH
-8,0,G$/GWp,1.14E-05,G$/GWh,14.749,GWp,0,0.5,0,876000,h,VN
+7,0,B. USD/GWp,0.00002,B. USD/GWh,3.28,GWp,0,0.3,0.07,700800,hours,TH
+8,0,B. USD/GWp,0.00002,B. USD/GWh,23.664,GWp,0,0.462,0.095,700800,hours,VN
 9,0,G$/GWp,1.14E-05,G$/GWh,8.503,GWp,0,0.5,0,876000,h,LA
 10,0,G$/GWp,1.43E-05,G$/GWh,7.377,GWp,0,0.5,0,876000,h,AU
 11,0,G$/GWp,0.00E+00,G$/GWh,0,GWp,0,0,0,876000,h,SA
