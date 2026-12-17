@@ -47,6 +47,7 @@ class CEM_Production_EL_Asset(Stock_Asset_STEVFNs):
 
     def define_structure(self, asset_structure):
             self.asset_structure = asset_structure
+            self.source_node_location = asset_structure["Location_1"]
             self.target_node_location = asset_structure["Location_1"]
             self.stock_node_location = asset_structure["Location_1"]
             self.target_node_location_2 = 0 # CO2 Budget node location set to 0 conventionally for global emissions budget node

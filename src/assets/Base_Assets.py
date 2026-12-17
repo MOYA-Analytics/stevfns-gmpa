@@ -208,17 +208,24 @@ class Asset_STEVFNs:
     def get_results_country(self, location_lookup):
         """Resolves this asset's reporting location to an ISO-2 code via
         location_lookup (dict: Network_Structure location index ->
-        Location_Parameters.csv location_name). Falls back from source to
-        target location. NOTE: for assets that span two locations (e.g.
-        *Transport* asset classes), this only reports the source-side
-        country -- see caveats in compile_results.py."""
+        Location_Parameters.csv location_name). 
+        Returns source when source and target are equal
+        Returns source-target when they differ"""
 
         source_loc = getattr(self, "source_node_location", None)
         target_loc = getattr(self, "target_node_location", None)
-        for loc in (source_loc, target_loc):
-            if loc is not None and loc != "NULL" and loc in location_lookup:
-                return location_lookup[loc]
-        return None
+        locations = {"source_loc": source_loc, "target_loc": target_loc}
+        for name, loc in locations.items():
+            if loc is None:
+                raise ValueError(f"{name} is None for {self.asset_name}")
+            if loc == "NULL":
+                raise ValueError(f"{name} is NULL for {self.asset_name}")
+            if loc not in location_lookup:
+                raise ValueError(f"{name} is not in location_lookup for {self.asset_name}")
+        if source_loc != target_loc: # Transport assets
+            return f"{location_lookup[source_loc]}-{location_lookup[target_loc]}"
+        else:
+            return location_lookup[source_loc]
 
     def get_results_technology_name(self, readable_names_df):
         """Looks up this asset's readable technology name from

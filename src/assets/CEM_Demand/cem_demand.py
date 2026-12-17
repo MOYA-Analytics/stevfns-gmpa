@@ -30,6 +30,8 @@ class CEM_Demand_Asset(Asset_STEVFNs):
 
     def define_structure(self, asset_structure):
         self.asset_structure = asset_structure
+        self.source_node_location = asset_structure["Location_1"]
+        self.target_node_location = asset_structure["Location_1"]
         self.node_location = asset_structure["Location_1"]
 
         self.target_node_times = np.arange(asset_structure["Start_Time"],

@@ -45,10 +45,10 @@ class NH3_Transport_Asset(Trade_Stock_Asset_STEVFNs):
         hour_of_day = relative_hours % self.hours_per_day
         self.target_node_times = (start + day_start +
                                 (hour_of_day + phase) % self.hours_per_day).astype(int)
-        print(f"[{self.asset_name} {self.source_node_location}->{self.target_node_location}] "
-                f"Period={self.departure_interval:g} h, Transport_Time={self.voyage_length:g} h: "
-                f"{self.edges_per_year} departure slot(s) per sampled year, "
-                f"arrival shifted {phase} h inside each sampled day.")
+        # print(f"[{self.asset_name} {self.source_node_location}->{self.target_node_location}] "
+        #         f"Period={self.departure_interval:g} h, Transport_Time={self.voyage_length:g} h: "
+        #         f"{self.edges_per_year} departure slot(s) per sampled year, "
+        #         f"arrival shifted {phase} h inside each sampled day.")
 
     def _dep_slot_interval(self, period):
         """

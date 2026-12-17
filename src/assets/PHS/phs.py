@@ -374,6 +374,7 @@ class PHS_Asset(Multi_Asset):
     def define_structure(self, asset_structure):
         self.asset_structure = asset_structure
         self._define_asset_structures()
+        self.source_node_location = asset_structure["Location_1"]
         self.target_node_location = self.assets_dictionary["Reservoir"].target_node_location
         return
  

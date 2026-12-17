@@ -19,7 +19,7 @@ class RE_WIND_Onshore_Lim_4_Asset(Stock_Asset_STEVFNs):
 
     def define_structure(self, asset_structure):
         self.asset_structure = asset_structure
-        self.source_node_location = "NULL"
+        self.source_node_location = asset_structure["Location_1"]
         self.target_node_location = asset_structure["Location_1"]
         self.stock_node_location = asset_structure["Location_1"]
         self.tech_node_location = asset_structure["Location_1"]
