@@ -273,6 +273,23 @@ class Asset_STEVFNs:
                 })
         return records
 
+    def get_total_npv_cost(self, include_terminal=True):
+        """Total NPV cost of this asset over the project horizon (Billion USD),
+        i.e. this asset's contribution to the objective. Includes terminal_charge
+        (NPV of repayments beyond the horizon) unless include_terminal=False.
+        Returns None if the asset has no cost expression or problem is unsolved."""
+        cost = getattr(self, "cost", None)
+        if cost is None or cost.value is None:
+            return None
+        total = float(cost.value)
+        if not include_terminal:
+            terminal = self.cost_fun_params.get("terminal_charge")
+            new_capacity = getattr(self, "new_capacity", None)
+            if (terminal is not None and getattr(terminal, "value", None) is not None
+                    and new_capacity is not None and new_capacity.value is not None):
+                total -= float(np.dot(terminal.value, new_capacity.value))
+        return total
+
             
 class Multi_Asset(Asset_STEVFNs):
     """Class that contains multiple assets

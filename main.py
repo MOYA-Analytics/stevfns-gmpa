@@ -21,7 +21,7 @@ from src.plotting import GMPA_plot_mitigation_curve
 from src.results.compile_results import (
     load_readable_names, compile_scenario_results, split_by_metric,
     join_capacities, aggregate_emissions_by_country, aggregate_costs_by_technology,
-    compile_hourly_flows, append_and_save, to_website_version
+    compile_npv_costs, append_and_save, to_website_version
 )
 
 def main():
@@ -163,6 +163,13 @@ def export_results(my_network, network_structure_df, location_parameters_df,
       dpacc-trajectories[-website].csv, emissions-over-time.csv,
       emissions-over-time-by-country.csv
     Call after a successful solve. Safe to skip when only testing feasibility.
+
+    To skip exporting results: 
+    # Linux/macOS
+        EXPORT_RESULTS=0 uv run python run_cases.py AA BB CC DD
+    # Windows PowerShell
+        $env:EXPORT_RESULTS="0"; uv run python run_cases.py AA BB CC DD
+
     """
     readable_names_df = load_readable_names(
         os.path.join(base_folder, "src", "results", "readable_names.csv"))
@@ -185,7 +192,10 @@ def export_results(my_network, network_structure_df, location_parameters_df,
     for tag, res_df in versions.items():
         costs_df, _ = split_by_metric(res_df)
         capacities_df = join_capacities(res_df)
-        technology_trajectories_df = aggregate_costs_by_technology(costs_df)
+        npv_df = compile_npv_costs(my_network, network_structure_df, location_parameters_df,
+                                   readable_names_df, my_network.scenario_name, case_study_name)
+        print(npv_df.columns.tolist())
+        technology_trajectories_df = aggregate_costs_by_technology(npv_df)
 
         append_and_save(technology_trajectories_df, _tagged(dpacc_trajectories_filename, tag))
         append_and_save(costs_df, _tagged(os.path.join(case_study_folder, "costs-over-time.csv"), tag))

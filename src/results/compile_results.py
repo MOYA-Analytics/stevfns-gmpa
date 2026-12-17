@@ -143,27 +143,55 @@ def aggregate_emissions_by_country(emissions_df):
     )
     return grouped
 
-def aggregate_costs_by_technology(costs_df):
-    """
-    Cost per technology, country, sceanrio for dpacc
-    trajectories result file
-    """
-    empty_cols = ["scenario_id", "scenario_type", "case_id",
-                  "country", "technology_name", "technology_cost"]
-    if costs_df.empty:
-        return pd.DataFrame(columns=empty_cols)
- 
+def aggregate_costs_by_technology(npv_df):
+    """Total NPV cost per technology, country, scenario (dpacc trajectories file)."""
+    out_cols = ["scenario_id", "scenario_type", "case_id",
+                "country", "technology_name", "technology_cost", "unit"]
+    if npv_df.empty:
+        return pd.DataFrame(columns=out_cols)
+
     grouped = (
-        costs_df
-        .groupby(["scenario_id", "scenario_type", "case_id", "country", "technology"],
-                  as_index=False)["value"]
+        npv_df
+        .groupby(["scenario_id", "scenario_type", "case_id",
+                  "country", "technology_name", "unit"],
+                 as_index=False, dropna=False)["technology_cost"]
         .sum()
     )
-    grouped["technology_name"] = grouped["technology"] + " [" + grouped["country"].astype(str) + "]"
+    grouped["technology_name"] = grouped["technology_name"] + " [" + grouped["country"].astype(str) + "]"
     grouped = grouped.rename(columns={"value": "technology_cost"})
-    return grouped[empty_cols]
+    return grouped[out_cols]
 
-def get_capacities_by_technology(costs_df):
+def compile_npv_costs(my_network, network_structure_df, location_parameters_df,
+                      readable_names_df, scenario_id, case_id, include_terminal=True):
+    """One row per asset: total NPV cost (Billion USD) over the project horizon."""
+    location_lookup = build_location_lookup(location_parameters_df)
+    scenario_type = determine_scenario_type(network_structure_df)
+
+    records = []
+    for asset in my_network.assets:
+        try:
+            npv = asset.get_total_npv_cost(include_terminal=include_terminal)
+        except Exception as e:
+            print(f"[compile_results] Skipping NPV cost for asset "
+                  f"{getattr(asset, 'asset_name', type(asset).__name__)} due to: {e}")
+            continue
+        if npv is None:
+            continue
+        records.append({
+            "scenario_id": scenario_id,
+            "scenario_type": scenario_type,
+            "case_id": case_id,
+            "country": asset.get_results_country(location_lookup),
+            "technology_name": asset.get_results_technology_name(readable_names_df),
+            "unit": "B. USD",
+            "technology_cost": npv,
+        })
+
+    return pd.DataFrame(records, columns=[
+        "scenario_id", "scenario_type", "case_id", "country",
+        "technology_name", "unit", "technology_cost"])
+
+def get_capacities_by_technology(costs_df): 
     """
     installed_cap_over_time.csv result file creation
     Need review over methodology for correct values
