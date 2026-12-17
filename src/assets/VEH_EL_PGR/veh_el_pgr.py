@@ -20,8 +20,8 @@ class VEH_EL_PGR_Asset(Base_Vehicle_Asset_STEVFNs):
     batt_node_type = "PGR_VEH_BESS" # Charging EV hourly edges
     batt_cap_node_type = "PGR_EV_BESS_Cap"
     charge_limit_node_type = "PGR_EV_Charge_Limit"
-    capacity_unit = "mpkm/yr"
-    demand_unit = "mpkm/yr"
+    capacity_unit = "mpkm/year"
+    demand_unit = "mpkm/year"
     period = 1
     transport_time = 0
 

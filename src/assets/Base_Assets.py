@@ -250,8 +250,8 @@ class Asset_STEVFNs:
         country = self.get_results_country(location_lookup)
 
         metric_specs = [
-            ("cost", "Billion USD/yr", self.get_period_costs), # reporting avg annual values
-            ("emissions", "MtCO2e/yr", self.get_period_emissions), # reporting avg annual values
+            ("cost", "B. USD/year", self.get_period_costs), # reporting avg annual values
+            ("emissions", "MtCO2e/year", self.get_period_emissions), # reporting avg annual values
             ("new_capacity", getattr(self, "capacity_unit", "GWp"), self.get_new_capacity),
             ("stock_capacity", getattr(self, "capacity_unit", "GWp"), self.get_operating_stock)
         ]
@@ -279,7 +279,7 @@ class Multi_Asset(Asset_STEVFNs):
     From original STEVFNs framework"""
     asset_name = "Multi_Asset"
     cost_fun = staticmethod(lambda costs_dictionary, cost_fun_params: cp.Constant(0))
-    assets_class_dictionary = dict() # dictionary that contains assetclasses
+    assets_class_dictionary = dict() # dictionary that contains asset classes
     def __init__(self):
         super().__init__()
         self.assets_dictionary = dict()

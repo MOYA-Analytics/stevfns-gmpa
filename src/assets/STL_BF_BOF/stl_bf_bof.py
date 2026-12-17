@@ -18,7 +18,7 @@ class STL_BF_BOF_Asset(Stock_Asset_STEVFNs):
     el_node_type = "EL"
     stock_node_type = "STL_BF_BOF_Production_Stock"
     decommission_mode = "decay_rate"
-    capacity_unit = "Mt steel/yr"
+    capacity_unit = "Mt steel/year"
     period = 1
     transport_time = 0
 

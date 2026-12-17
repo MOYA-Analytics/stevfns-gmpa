@@ -18,7 +18,7 @@ class CEM_Production_EL_Asset(Stock_Asset_STEVFNs):
     el_node_type = "EL"                                   # hourly electricity node
     stock_node_type = "CEM_Production_EL_Stock"
     decommission_mode = "decay_rate"
-    capacity_unit = "Mt cement/yr"
+    capacity_unit = "Mt cement/year"
     period = 1
     transport_time = 0
 
