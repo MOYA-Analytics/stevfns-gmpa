@@ -1,5 +1,5 @@
 Type,sizing_constant,sizing_constant_unit,lifespan,lifespan_unit,RE_type,set_size,set_number,maximum_size,maximum_size_unit,interest_rate,existing_capacity,existing_capacity_unit,existing_capacity_decay_rate,location_name
-0,100,G$/GWp,262800,h,WINDOUT,24,0,0,GWp,0.02,0.1,GWp,0.005,SG
+0,100,G$/GWp,262800,h,WINDOUT,24,0,0,GWp,0.02,0,GWp,0,SG
 1,1.022457,B. USD/GWp,262800,hours,WINDOUT,24,0,579.9955,GWp,0.0825,0,GWp,0,ID
 2,2.532347338,G$/GWp,262800,h,WINDOUT,24,0,10.0264,GWp,0.02,0.1,GWp,0.005,MY
 3,2.546930602,G$/GWp,262800,h,WINDOUT,24,0,0.0288,GWp,0.02,0.1,GWp,0.005,BN
