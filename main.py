@@ -194,7 +194,6 @@ def export_results(my_network, network_structure_df, location_parameters_df,
         capacities_df = join_capacities(res_df)
         npv_df = compile_npv_costs(my_network, network_structure_df, location_parameters_df,
                                    readable_names_df, my_network.scenario_name, case_study_name)
-        print(npv_df.columns.tolist())
         technology_trajectories_df = aggregate_costs_by_technology(npv_df)
 
         append_and_save(technology_trajectories_df, _tagged(dpacc_trajectories_filename, tag))
